@@ -1,7 +1,7 @@
 /**
  * Aakash SystemCraft — Website backend (Google Apps Script)
- * 1) Lead form  → "Received data" tab
- * 2) Portfolio  → "Website Portfolio" tab se site par apne aap dikhta hai
+ * 1) Lead form  → "Data collect" tab
+ * 2) Portfolio  → "Link details" tab se site par apne aap dikhta hai
  *
  * SETUP (ek baar):
  *  - Sheet mein: Extensions > Apps Script > ye pura code paste karo > Save
@@ -11,11 +11,11 @@
  * Code badalne ke baad: Deploy > Manage deployments > Edit (pencil) > Version: New version > Deploy (URL wahi rahega)
  */
 
-const LEAD_SHEET = 'Received data';
+const LEAD_SHEET = 'Data collect';
 const LEAD_HEADERS = ['Timestamp','Name','Mobile','Email','Business','City','Services Needed','Message','Source','Status','Follow-up Date','Remarks'];
 const ALERT_EMAIL = true; // har naye lead par email
 
-const PF_SHEET = 'Website Portfolio';
+const PF_SHEET = 'Link details';
 const PF_HEADERS = ['Show (Yes/No)','Category','Title','Type','Link','Image URL (optional)','Description (optional)','Order'];
 const PF_TYPES = ['Software','Website','Video','Image','PPT','Other'];
 
@@ -104,7 +104,7 @@ function setup() {
     ["Yes", "Dashboards, Tasks & HR", "New Joiner", "Software", "https://script.google.com/macros/s/AKfycbzTrDDPMmDimI4Lat5gjHyBQHAS4eMxOAD8BC0PCQgU2rN5gwPIiqAsPsBiAjdhWLSL/exec", "", "", 18],
     ["Yes", "Dashboards, Tasks & HR", "Employee Exit", "Software", "https://script.google.com/macros/s/AKfycbys4ftf1k-DWOdOF-WGWvRVlw5LT7auZJhCmTHdplo-lk1CBqQz7tafHzVkaAM5GJhz/exec?page=exit", "", "", 19],
     ["Yes", "Dashboards, Tasks & HR", "WhatsApp Sender", "Software", "https://script.google.com/macros/s/AKfycbxsCMIS5Twy1nwePrBHEtcqjfwh4suH6yD7cjhrUeimV4vWsKMvqLtNkIWSghbQyaaHVA/exec", "", "", 20],
-    ["Yes", "Dashboards, Tasks & HR", "Aakash ERP", "Software", "https://script.google.com/macros/s/AKfycbxaNj2qle6I9ekGvNnDdnHvEvNS2b2VqvHJfQGWS-KkLz-W8U8AUFoZvT16iOjgeL00/exec", "", "", 21],
+    ["No", "Dashboards, Tasks & HR", "Aakash ERP", "Software", "https://script.google.com/macros/s/AKfycbxaNj2qle6I9ekGvNnDdnHvEvNS2b2VqvHJfQGWS-KkLz-W8U8AUFoZvT16iOjgeL00/exec", "", "", 21],
     ["Yes", "Websites & Marketplaces", "Business", "Website", "https://script.google.com/macros/s/AKfycbwWMgpcCRGbo13uU6E-uKpLnyM9zDlItFA8YHNHKdGhl2mVWwdMlv56TYAk74nrqovuFw/exec?page=business&id=client1", "", "", 22],
     ["Yes", "Websites & Marketplaces", "E-commerce", "Website", "https://script.google.com/macros/s/AKfycbwWMgpcCRGbo13uU6E-uKpLnyM9zDlItFA8YHNHKdGhl2mVWwdMlv56TYAk74nrqovuFw/exec?page=ecommerce&id=client1", "", "", 23],
     ["Yes", "Websites & Marketplaces", "Restaurant", "Website", "https://script.google.com/macros/s/AKfycbwWMgpcCRGbo13uU6E-uKpLnyM9zDlItFA8YHNHKdGhl2mVWwdMlv56TYAk74nrqovuFw/exec?page=restaurant&id=client1", "", "", 24],
