@@ -25,7 +25,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Aakash SystemCraft","url":"https://aakashsystemcraft.github.io/","telephone":"+91-9355210589","founder":{"@type":"Person","name":"Aakash Verma","image":"https://aakashsystemcraft.github.io/aakash-verma.jpg"},"image":"https://aakashsystemcraft.github.io/aakash-verma.jpg","description":"Custom ERP, inventory with barcode scanning, order-to-dispatch tracking and MIS dashboards for Indian businesses, built on Google Workspace.","areaServed":"IN","address":{"@type":"PostalAddress","addressLocality":"Delhi","addressRegion":"Delhi NCR","addressCountry":"IN"}}
 </script>
-<meta name="description" content="Custom ERP, inventory with barcode scanning, order-to-dispatch tracking and MIS dashboards for Indian businesses. Built on Google Workspace. Zero monthly fees.">
+<meta name="description" content="Custom ERP, inventory with barcode scanning, order-to-dispatch tracking and MIS dashboards for Indian businesses. Google Sheets automation se React + Node.js + PostgreSQL server ERP tak.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -316,6 +316,32 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
 .wa-float{position:fixed;right:calc(18px + env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;gap:8px;background:#1FA855;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:13px 18px;border-radius:999px;box-shadow:0 10px 30px -8px #0008}
 .wa-float svg{width:20px;height:20px}
 @media (max-width:520px){.wa-float span{display:none}.wa-float{padding:14px}}
+/* Tech range: Level 1 Sheets -> Level 2 server ERP */
+.levels{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:stretch}
+.level{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:28px;display:grid;gap:14px;align-content:start}
+.level.lv-pro{border:2px solid var(--accent)}
+.lv-tag{font:600 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+.lv-for{color:var(--muted);font-size:14px}
+.level ul,.case-pts{margin:0;padding:0;list-style:none;display:grid;gap:8px;font-size:15px}
+.level li::before,.case-pts li::before{content:"✓  ";color:var(--ok);font-weight:700}
+.lv-cost{font-family:var(--mono);font-size:13px;color:var(--muted);border-top:1px solid var(--line);padding-top:14px}
+.lv-arrow{display:grid;place-items:center;align-content:center;gap:6px;font:700 28px var(--display);color:var(--accent);text-align:center}
+.lv-arrow span{font:600 11px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);max-width:10ch;line-height:1.3}
+.case{margin-top:28px;display:grid;grid-template-columns:1.25fr 1fr;gap:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.case-text{padding:30px;display:grid;gap:14px;align-content:start}
+.case-text > p:not(.eyebrow){color:var(--muted);font-size:15.5px}
+.case-text .case-next{color:var(--ink);font-weight:600;font-size:14.5px;border-top:1px solid var(--line);padding-top:14px}
+.flow{background:var(--sunk);border-left:1px solid var(--line);padding:30px;display:grid;gap:0;align-content:center;justify-items:stretch}
+.fl-node{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:2px;text-align:center}
+.fl-node b{font-family:var(--display);font-stretch:90%;font-size:17px}
+.fl-node span{font:500 12px var(--mono);color:var(--muted)}
+.fl-node.fl-db{border:2px solid var(--accent)}
+.fl-link{font:600 11px var(--mono);letter-spacing:.06em;color:var(--accent);text-align:center;padding:8px 0 8px;position:relative}
+.fl-link::before{content:"↓ ";font-size:14px}
+.fl-foot{margin-top:16px;font:600 12px var(--mono);color:var(--muted);text-align:center}
+.lv-arrow i{font-style:normal}
+@media (max-width:900px){.levels{grid-template-columns:1fr}.lv-arrow{grid-auto-flow:column;justify-content:center;gap:10px;font-size:22px}.lv-arrow span{max-width:none}.lv-arrow .ar{transform:rotate(90deg)}.case{grid-template-columns:1fr}.flow{border-left:0;border-top:1px solid var(--line)}}
+.lv-arrow .ar{display:inline-block}
 </style>
 </head>
 <body>
@@ -324,7 +350,7 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
   <div class="wrap">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i style="width:3px"></i><i style="width:1px"></i><i style="width:4px"></i><i style="width:1px"></i><i style="width:2px"></i></span>Aakash SystemCraft</a>
     <div class="nav-links">
-      <a href="#systems">Systems</a><a href="#demo">Live Demo</a><a href="#process">Process</a><a href="#work">Portfolio</a><a href="#plans">Plans</a><a href="#faq">FAQ</a>
+      <a href="#systems">Systems</a><a href="#demo">Live Demo</a><a href="#process">Process</a><a href="#stack">Tech</a><a href="#work">Portfolio</a><a href="#plans">Plans</a><a href="#faq">FAQ</a>
     </div>
     <a class="btn btn-primary" href="#contact">Free Demo Book Karo</a>
   </div>
@@ -487,6 +513,72 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
   </div>
 </section>
 
+<section class="band demo" id="stack">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Tech range</p>
+      <h2>Google Sheet se cloud server tak. Har level ka system.</h2>
+      <p class="lede">Shuruaat Google Sheets aur Apps Script se, zero monthly fees ke saath. Business bada ho, team badhe, data lakhon rows ka ho, to wahi system asli web software ban jaata hai: React, Node.js, PostgreSQL, apne server par.</p>
+    </div>
+
+    <div class="levels">
+      <article class="level">
+        <p class="lv-tag">Level 1 · Google Workspace</p>
+        <h3>Sheets automation</h3>
+        <p class="lv-for">Chhote se mid-size business, jaldi shuru karna hai</p>
+        <ul>
+          <li>Google Sheets + Apps Script + Forms</li>
+          <li>AppSheet mobile apps, Looker / Power BI dashboards</li>
+          <li>Email &amp; WhatsApp alerts, auto task handover</li>
+          <li>Data aapke apne Google Drive mein</li>
+        </ul>
+        <p class="lv-cost">₹0 monthly · live in 7–21 days</p>
+      </article>
+
+      <div class="lv-arrow" aria-hidden="true"><span>Business bada hua?</span><i class="ar">→</i></div>
+
+      <article class="level lv-pro">
+        <p class="lv-tag">Level 2 · Cloud server ERP</p>
+        <h3>Asli web software</h3>
+        <p class="lv-for">Badi team, lakhon entries, roles aur speed chahiye</p>
+        <ul>
+          <li><b>React</b> screens: computer aur mobile, app jaisa feel</li>
+          <li><b>Node.js + Express</b> REST API: rules, login, security</li>
+          <li><b>PostgreSQL</b> database: lakhon rows, fast search</li>
+          <li><b>GitHub</b> private code + <b>Render / VPS</b> hosting, auto-deploy</li>
+          <li>Role-wise login, history log, Excel export, roz backup</li>
+        </ul>
+        <p class="lv-cost">Server ₹0–1,000/mahina (provider ko seedha) · mera koi monthly fee nahi</p>
+      </article>
+    </div>
+
+    <div class="case">
+      <div class="case-text">
+        <p class="eyebrow">Live case · Tarpaulin manufacturer, India</p>
+        <h3>22-column Google Sheet → Sales NBD web ERP</h3>
+        <p>Naye client aur order follow-up ka poora kaam ek Sheet mein chalta tha. Use asli software mein badla: har sales person ka apna login, follow-up dates apne aap, overdue laal, aur owner ke liye ek dashboard.</p>
+        <ul class="case-pts">
+          <li>NBD ID auto, duplicate mobile block, 10-digit check</li>
+          <li>Follow-up apne aap: entry + 7 din, phir har order + 30 din</li>
+          <li>Client status apne aap: Lead → New → Repeat → Regular</li>
+          <li>Admin sab dekhe, sales person sirf apne clients</li>
+          <li>Kisne kab kya kiya: poori history, undo, Excel, backup</li>
+          <li>Galat password par lock, secure login, HTTPS</li>
+        </ul>
+        <p class="case-next">Agle modules isi database par: Sales Order → Dispatch → Purchase PO → Stock → HR.</p>
+      </div>
+      <div class="flow" role="img" aria-label="System flow: Browser se REST API, Node.js server, phir PostgreSQL database">
+        <div class="fl-node"><b>Browser / Mobile</b><span>React screen</span></div>
+        <div class="fl-link">REST API · JSON</div>
+        <div class="fl-node"><b>Node.js + Express</b><span>Rules · login · security</span></div>
+        <div class="fl-link">SQL</div>
+        <div class="fl-node fl-db"><b>PostgreSQL</b><span>Clients · orders · history</span></div>
+        <div class="fl-foot">GitHub push → Render auto-deploy</div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="band" id="work">
   <div class="wrap">
     <div class="sec-head">
@@ -580,7 +672,8 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
     <div class="sec-head"><p class="eyebrow">FAQ</p><h2>Sawaal jo log pehle poochte hain.</h2></div>
     <div class="faq">
       <details><summary>Aap company ho ya freelancer?</summary><p>Main independent freelancer hoon. 2018 se 20+ businesses ke liye systems bana chuka hoon. Aap seedha mujhse baat karte ho, koi middleman nahi, isliye kaam fast hota hai aur cost kam rehti hai.</p></details>
-      <details><summary>Kya mujhe koi software ya server kharidna padega?</summary><p>Nahi. System aapke apne Google account (Sheets, Forms, Apps Script) par chalta hai. Koi server, koi monthly fee nahi. Data aapke Drive mein rehta hai.</p></details>
+      <details><summary>Kya mujhe koi software ya server kharidna padega?</summary><p>Level 1 mein nahi. System aapke apne Google account (Sheets, Forms, Apps Script) par chalta hai. Koi server, koi monthly fee nahi. Data aapke Drive mein rehta hai. Level 2 (server ERP) mein free hosting se shuru kar sakte hain; roz ke bade kaam ke liye ₹600–1,000/mahina ka server aap seedha provider se lete ho, mera koi monthly fee nahi.</p></details>
+      <details><summary>Abhi Google Sheet chal rahi hai. Baad mein asli software mein shift ho sakta hai?</summary><p>Haan. Aapki Sheet ke columns aur rules ko database tables, screens aur login mein badal dete hain (React + Node.js + PostgreSQL). Purana data import hota hai, aur 1–2 hafte dono saath chalte hain taaki koi entry na chhoote. Code aapke naam ke private GitHub mein rehta hai.</p></details>
       <details><summary>Barcode scanner kaunsa chahiye?</summary><p>Koi bhi USB ya Bluetooth barcode scanner chalega (₹1,500–2,500 range). Mobile camera se bhi scan ho sakta hai. Barcode labels hum system se hi print karwa dete hain.</p></details>
       <details><summary>Staff ko computer nahi aata, chalega?</summary><p>Haan. Screens simple rakhte hain, bade buttons, Hindi labels agar chahiye. Training hum khud dete hain aur short video bhi banake dete hain.</p></details>
       <details><summary>Mera purana Excel data kya hoga?</summary><p>Purana stock, customer aur product data import kar dete hain, taaki day one se system ready ho.</p></details>
@@ -638,7 +731,7 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
   </div>
 </section>
 
-<footer><div class="wrap"><span>© 2026 Aakash SystemCraft · Freelance ERP &amp; Business Automation Services</span><span>Built on Google Workspace · Delhi NCR · Pan-India remote</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Aakash SystemCraft · Freelance ERP &amp; Business Automation Services</span><span>Google Workspace se cloud server tak · Delhi NCR · Pan-India remote</span></div></footer>
 
 <a class="wa-float" href="https://wa.me/919355210589?text=Hi%20Aakash%2C%20mujhe%20business%20automation%20ka%20free%20demo%20chahiye." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
   <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>
@@ -818,8 +911,9 @@ loadPortfolio();
    SHEET_URL = Apps Script Web App URL (Deploy > New deployment > Web app). Form data "Received data" tab mein jayega. */
 $('#leadForm').addEventListener('submit',async e=>{
   e.preventDefault();
-  const name=$('#lName').value.trim(),phone=$('#lPhone').value.replace(/\D/g,'');
-  if(!name||phone.length<10){$('#lErr').hidden=false;return}
+  const name=$('#lName').value.trim();let phone=$('#lPhone').value.replace(/\D/g,'');
+  if(phone.length>10)phone=phone.replace(/^(91|0)/,'');
+  if(!name||!/^[6-9]\d{9}$/.test(phone)){$('#lErr').hidden=false;return}
   $('#lErr').hidden=true;
   const needs=[...document.querySelectorAll('.needs input:checked')].map(i=>i.value).join(', ')||'Not sure yet';
   const data={name,phone,email:$('#lEmail').value.trim(),business:$('#lBiz').value.trim(),city:$('#lCity').value.trim(),services:needs,message:$('#lMsg').value.trim(),source:location.hostname||'website'};
@@ -828,11 +922,12 @@ $('#leadForm').addEventListener('submit',async e=>{
   const out=$('#lOut'),btn=$('#lBtn');btn.disabled=true;btn.textContent='Bhej rahe hain…';
   let saved=false;
   if(SHEET_URL.startsWith('https://')){
-    try{await fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});saved=true}catch(err){saved=false}
+    try{const r=await fetch(SHEET_URL,{method:'POST',body:new URLSearchParams(data)});const d=await r.json();saved=!!(d&&d.ok)}
+    catch(err){try{await fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams(data)});saved=true}catch(e2){saved=false}}
   }
   out.hidden=false;
   out.innerHTML=saved
-    ?`✓ Thank you ${name}! Request mil gayi. 24 ghante ke andar call aayega. Jaldi chahiye to <a href="${wa}" target="_blank" rel="noopener">WhatsApp karo ↗</a>`
+    ?`✓ Thank you ${name}! Aapki request save ho gayi. Hum 24 ghante ke andar aapko call karenge.`
     :`Details ready hain. <a href="${wa}" target="_blank" rel="noopener">WhatsApp kholke Send dabao ↗</a> — ya +91 93552 10589 par call karo.`;
   if(saved)$('#leadForm').reset();
   btn.disabled=false;btn.textContent='Free Demo Book Karo →';
