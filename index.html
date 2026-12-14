@@ -2,6 +2,9 @@
 <html lang="en-IN">
 <head>
 <meta charset="utf-8">
+<!-- Google Analytics (GA4) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GBYN7WMLZB"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-GBYN7WMLZB');</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Aakash SystemCraft | Custom ERP, Inventory &amp; Business Automation – Delhi NCR</title>
 <meta name="robots" content="index, follow">
@@ -929,8 +932,20 @@ $('#leadForm').addEventListener('submit',async e=>{
   out.innerHTML=saved
     ?`✓ Thank you ${name}! Aapki request save ho gayi. Hum 24 ghante ke andar aapko call karenge.`
     :`Details ready hain. <a href="${wa}" target="_blank" rel="noopener">WhatsApp kholke Send dabao ↗</a> — ya +91 93552 10589 par call karo.`;
+  if(saved&&window.gtag)gtag('event','generate_lead',{form:'free_demo',services:needs,city:data.city||''});
   if(saved)$('#leadForm').reset();
   btn.disabled=false;btn.textContent='Free Demo Book Karo →';
+});
+/* ---------- ANALYTICS: contact clicks ---------- */
+document.addEventListener('click',e=>{
+  if(!window.gtag)return;
+  const a=e.target.closest('a,button');if(!a)return;
+  const href=a.getAttribute('href')||'';
+  const box=a.closest('section,header,nav,footer');const where=box?(box.id||box.tagName.toLowerCase()):(a.className||'page');
+  if(/wa\.me|whatsapp\.com\/send/.test(href))gtag('event','whatsapp_click',{location:where});
+  else if(href.startsWith('tel:'))gtag('event','call_click',{location:where});
+  else if(a.hasAttribute('data-copy'))gtag('event','copy_phone',{location:where});
+  else if(href==='#contact')gtag('event','demo_button_click',{location:where});
 });
 })();
 </script>
