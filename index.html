@@ -28,7 +28,7 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"Aakash SystemCraft","url":"https://aakashsystemcraft.github.io/","telephone":"+91-9355210589","founder":{"@type":"Person","name":"Aakash Verma","image":"https://aakashsystemcraft.github.io/aakash-verma.jpg"},"image":"https://aakashsystemcraft.github.io/aakash-verma.jpg","description":"Custom ERP, inventory with barcode scanning, order-to-dispatch tracking and MIS dashboards for Indian businesses, built on Google Workspace.","areaServed":"IN","address":{"@type":"PostalAddress","addressLocality":"Delhi","addressRegion":"Delhi NCR","addressCountry":"IN"}}
 </script>
-<meta name="description" content="Custom ERP, inventory with barcode scanning, order-to-dispatch tracking and MIS dashboards for Indian businesses. Google Sheets automation se React + Node.js + PostgreSQL server ERP tak.">
+<meta name="description" content="Custom ERP, inventory with barcode scanning, order-to-dispatch tracking and MIS dashboards for Indian businesses. Google Sheets automation se server ERP aur Android app tak.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
@@ -370,20 +370,37 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
 .wlinks a.wl-main:hover{color:#fff;filter:brightness(1.1)}
 .new-tag{font:700 10.5px var(--mono);letter-spacing:.1em;background:var(--signal);color:#16110A;padding:3px 7px;border-radius:4px;vertical-align:4px;margin-left:8px}
 @media (max-width:560px){.hero-erp{grid-template-columns:1fr}.hero-erp .ic{display:none}}
+
+/* Android app */
+#app{scroll-margin-top:80px}
+.app-stage{background:var(--sunk);border-left:1px solid var(--line);padding:30px 20px;display:grid;place-items:center;align-content:center;gap:12px}
+.phone{width:min(250px,100%);background:var(--ink);border-radius:30px;padding:9px;box-shadow:0 24px 48px -24px #0D182880}
+.phone-in{background:var(--bg);border-radius:22px;overflow:hidden;font-size:13px}
+.ph-bar{background:#354A5F;color:#fff;padding:14px 14px 11px;display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.ph-bar small{font:600 10.5px var(--mono);background:var(--ok);padding:3px 7px;border-radius:4px}
+.ph-body{padding:12px;display:grid;gap:9px}
+.ph-card{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:9px 11px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ph-card small{display:block;color:var(--muted);font-size:11.5px}
+.ph-card em{font:600 11px var(--mono);color:var(--ok);white-space:nowrap}
+.ph-map{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
+.ph-btn{background:var(--crit);color:#fff;text-align:center;font-weight:700;border-radius:8px;padding:10px}
+.app-stage figcaption{font:500 12px var(--mono);color:var(--muted);text-align:center}
+figure.app-stage{margin:0}
+@media (max-width:900px){.app-stage{border-left:0;border-top:1px solid var(--line)}}
 </style>
 </head>
 <body>
 
 <div class="topbar" role="note"><div class="wrap">
-  <b>NEW</b><span>Ab <strong>Cloud Server ERP</strong> bhi: React + Node.js + PostgreSQL, apna login, lakhon entries.</span>
-  <a href="https://nbd-system.onrender.com/" target="_blank" rel="noopener">Live ERP dekho ↗</a>
+  <b>NEW</b><span>Ab <strong>Android app</strong> bhi: field salesman ki visit, order aur live route, seedha ERP mein.</span>
+  <a href="#app">App dekho ↓</a>
 </div></div>
 
 <nav class="nav" aria-label="Main">
   <div class="wrap">
     <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"><i style="width:3px"></i><i style="width:1px"></i><i style="width:4px"></i><i style="width:1px"></i><i style="width:2px"></i></span>Aakash SystemCraft</a>
     <div class="nav-links">
-      <a href="#stack" class="nav-hot">Server ERP</a><a href="#systems">Systems</a><a href="#demo">Live Demo</a><a href="#process">Process</a><a href="#stack">Tech</a><a href="#work">Portfolio</a><a href="#plans">Plans</a><a href="#faq">FAQ</a>
+      <a href="#stack" class="nav-hot">Server ERP</a><a href="#app" class="nav-hot">Android App</a><a href="#systems">Systems</a><a href="#demo">Live Demo</a><a href="#process">Process</a><a href="#stack">Tech</a><a href="#work">Portfolio</a><a href="#plans">Plans</a><a href="#faq">FAQ</a>
     </div>
     <a class="btn btn-primary" href="#contact">Free Demo Book Karo</a>
   </div>
@@ -402,10 +419,10 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
       </div>
       <div class="hero-erp">
         <div class="ic" aria-hidden="true">ERP</div>
-        <div><b>Google Sheets ERP + Cloud Server ERP, dono banata hoon.</b>
+        <div><b>Google Sheets ERP, Cloud Server ERP aur Android app, teeno banata hoon.</b>
           <span>Business bada hua to Sheets wala system asli web software ban jaata hai: React, Node.js, PostgreSQL. <a href="#stack">Kaise? Dekho →</a></span></div>
       </div>
-      <div class="hero-proof"><span>Server ERP: React + Node + PostgreSQL</span><span>20+ clients served</span><span>30+ live apps built</span><span>No monthly fees</span><span>Works on phone</span><span>Hindi/English training</span></div>
+      <div class="hero-proof"><span>Server ERP: React + Node + PostgreSQL</span><span>20+ clients served</span><span>30+ live apps built</span><span>No monthly fees</span><span>Android app bhi</span><span>Hindi/English training</span></div>
       <div class="owner"><img src="aakash-avatar.jpg" alt="Aakash Verma" width="56" height="56"><div><b>Aakash Verma</b><span>Founder · Business Automation Consultant</span></div></div>
     </div>
     <div class="scanner" aria-label="Live scanning illustration">
@@ -585,6 +602,7 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
           <li><b>Node.js + Express</b> REST API: rules, login, security</li>
           <li><b>PostgreSQL</b> database: lakhon rows, fast search</li>
           <li><b>GitHub</b> private code + <b>Render / VPS</b> hosting, auto-deploy</li>
+          <li><b>Android app</b>: usi ERP se juda, apne naam aur icon ke saath</li>
           <li>Role-wise login, history log, Excel export, roz backup</li>
         </ul>
         <p class="lv-cost">Server ₹0–1,000/mahina (provider ko seedha) · mera koi monthly fee nahi</p>
@@ -614,7 +632,7 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
           <li>Kisne kab kya kiya: poori history, undo, Excel, backup</li>
           <li>Galat password par lock, secure login, HTTPS</li>
         </ul>
-        <p class="case-next">Live: Sales NBD → Sales Order → FMS (order to dispatch). Agle modules isi database par: Purchase PO → Stock → Production → HR.</p>
+        <p class="case-next">Live: Sales NBD → Sales Order → FMS (order to dispatch) → Purchase → Stock → Production → CRM → Android app. Sab ek hi database par.</p>
       </div>
       <div class="flow" role="img" aria-label="System flow: Browser se REST API, Node.js server, phir PostgreSQL database">
         <div class="fl-node"><b>Browser / Mobile</b><span>React screen</span></div>
@@ -624,6 +642,41 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
         <div class="fl-node fl-db"><b>PostgreSQL</b><span>Clients · orders · history</span></div>
         <div class="fl-foot">GitHub push → Render auto-deploy</div>
       </div>
+    </div>
+
+    <div class="case" id="app">
+      <div class="case-text">
+        <p class="eyebrow">Android app · Field sales</p>
+        <h3>Salesman ka poora din, ek app mein<span class="new-tag">NEW</span></h3>
+        <p>Wahi ERP, ab phone par app ki tarah. Salesman duty start karta hai, client ke paas jaakar visit aur order daalta hai. Owner office se dekhta hai ki kaun kahan hai aur din mein kya kaam hua.</p>
+        <ul class="case-pts">
+          <li>Start Duty / End Duty se attendance apne aap</li>
+          <li>Live map aur poore din ka route, kitne km chale</li>
+          <li>Har visit: jagah, samay, kya baat hui, order mila ya nahi</li>
+          <li>Wahin se order form, available stock dekh kar</li>
+          <li>Salesman sirf apne clients aur orders dekhe, owner sab dekhe</li>
+          <li>Location sirf duty ke samay li jaati hai, uske baad nahi</li>
+        </ul>
+        <div class="live-erp">
+          <a class="btn btn-primary" href="https://wa.me/919355210589?text=Hi%20Aakash%2C%20mujhe%20Android%20app%20ka%20demo%20chahiye." target="_blank" rel="noopener">WhatsApp par app demo maango →</a>
+          <small>Aapke naam aur icon ke saath. Android 8 ya usse naya phone.</small>
+        </div>
+        <p class="case-next">ERP mein naya feature aata hai to app mein bhi apne aap dikhta hai. Data server par rehta hai, isliye phone badle ya app delete ho, record safe.</p>
+      </div>
+      <figure class="app-stage">
+        <div class="phone" role="img" aria-label="App ki My Day screen ka namuna: duty chalu, route map, do visits aur End Duty button">
+          <div class="phone-in" aria-hidden="true">
+            <div class="ph-bar"><span>My Day</span><small>ON DUTY</small></div>
+            <div class="ph-body">
+              <svg class="ph-map" viewBox="0 0 210 110"><rect width="210" height="110" fill="#E9EFE6"/><path d="M0 32H210M0 82H210M48 0V110M140 0V110" stroke="#fff" stroke-width="8"/><path d="M20 82H48V32H140V82H186" fill="none" stroke="#1546C9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="20" cy="82" r="6" fill="#17894B"/><circle cx="92" cy="32" r="6" fill="#F2A900"/><circle cx="140" cy="62" r="6" fill="#F2A900"/><circle cx="186" cy="82" r="7" fill="#C9301F" stroke="#fff" stroke-width="2"/></svg>
+              <div class="ph-card"><div><b>Sharma Traders</b><small>11:20 · 18 min</small></div><em>Order mila</em></div>
+              <div class="ph-card"><div><b>Gupta Store</b><small>12:45 · 10 min</small></div><em style="color:var(--warn)">Follow-up</em></div>
+              <div class="ph-btn">End Duty</div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Namuna screen, sample data</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -640,6 +693,7 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
         <p class="wg-sub">React + Node.js + PostgreSQL par bana asli web software: role-wise login, order se dispatch tak FMS, doer-wise kaam, score board, voice alerts. Login page khulega; demo login ke liye call / WhatsApp karo.</p>
         <div class="wlinks">
           <a class="wl-main" href="https://nbd-system.onrender.com/" target="_blank" rel="noopener">ASC ERP (Server ERP)</a>
+          <a href="#app">Android App (Field Sales)</a>
         </div></div>
       <div class="wgroup"><h3>Inventory &amp; Purchase</h3><div class="wlinks">
         <a href="https://script.google.com/macros/s/AKfycbz3naZPuGx5xMQz4Pxs1Yz4NG6d3VHrjQtIHMaZ6FFokDUvLUZ18RTptZ3Zaoqxaw_O3Q/exec" target="_blank" rel="noopener">Master ERP (IMS)</a>
@@ -728,6 +782,7 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
       <details><summary>Aap company ho ya freelancer?</summary><p>Main independent freelancer hoon. 2018 se 20+ businesses ke liye systems bana chuka hoon. Aap seedha mujhse baat karte ho, koi middleman nahi, isliye kaam fast hota hai aur cost kam rehti hai.</p></details>
       <details><summary>Kya mujhe koi software ya server kharidna padega?</summary><p>Level 1 mein nahi. System aapke apne Google account (Sheets, Forms, Apps Script) par chalta hai. Koi server, koi monthly fee nahi. Data aapke Drive mein rehta hai. Level 2 (server ERP) mein free hosting se shuru kar sakte hain; roz ke bade kaam ke liye ₹600–1,000/mahina ka server aap seedha provider se lete ho, mera koi monthly fee nahi.</p></details>
       <details><summary>Abhi Google Sheet chal rahi hai. Baad mein asli software mein shift ho sakta hai?</summary><p>Haan. Aapki Sheet ke columns aur rules ko database tables, screens aur login mein badal dete hain (React + Node.js + PostgreSQL). Purana data import hota hai, aur 1–2 hafte dono saath chalte hain taaki koi entry na chhoote. Code aapke naam ke private GitHub mein rehta hai.</p></details>
+      <details><summary>Kya mere business ka Android app bhi banega?</summary><p>Haan. App Level 2 (server ERP) se juda hota hai: wahi login, wahi data. App file seedha staff ke phone mein install hoti hai. Play Store par bhi daalna ho to Google ka developer account alag se lagta hai. iPhone par wahi system browser mein chalta hai.</p></details>
       <details><summary>Barcode scanner kaunsa chahiye?</summary><p>Koi bhi USB ya Bluetooth barcode scanner chalega (₹1,500–2,500 range). Mobile camera se bhi scan ho sakta hai. Barcode labels hum system se hi print karwa dete hain.</p></details>
       <details><summary>Staff ko computer nahi aata, chalega?</summary><p>Haan. Screens simple rakhte hain, bade buttons, Hindi labels agar chahiye. Training hum khud dete hain aur short video bhi banake dete hain.</p></details>
       <details><summary>Mera purana Excel data kya hoga?</summary><p>Purana stock, customer aur product data import kar dete hain, taaki day one se system ready ho.</p></details>
