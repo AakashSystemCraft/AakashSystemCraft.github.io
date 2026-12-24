@@ -386,6 +386,7 @@ footer .wrap{color:#B7C2D3;display:flex;justify-content:space-between;flex-wrap:
 .ph-card em{font:600 11px var(--mono);color:var(--ok);white-space:nowrap}
 .ph-map{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:8px}
 .ph-btn{background:var(--crit);color:#fff;text-align:center;font-weight:700;border-radius:8px;padding:10px}
+.ph-me{justify-self:end;max-width:88%;background:var(--accent);color:#fff;border-radius:10px 10px 2px 10px;padding:8px 11px;font-size:12.5px;line-height:1.4}
 .app-stage figcaption{font:500 12px var(--mono);color:var(--muted);text-align:center}
 figure.app-stage{margin:0}
 @media (max-width:900px){.app-stage{border-left:0;border-top:1px solid var(--line)}}
@@ -395,7 +396,7 @@ figure.app-stage{margin:0}
 
 <div class="topbar" role="note"><div class="wrap">
   <b>NEW</b><span>Ab <strong>Android app</strong> bhi: field salesman ki visit, order aur live route, seedha ERP mein.</span>
-  <a href="#app">App dekho ↓</a> · <a href="https://nbd-system.onrender.com/chat/" target="_blank" rel="noopener">💬 ASC Chat kholo ↗</a>
+  <a href="#app">App dekho ↓</a> · <a href="#ai-assistant">🤖 AI Assistant dekho ↓</a> · <a href="https://nbd-system.onrender.com/chat/" target="_blank" rel="noopener">💬 ASC Chat kholo ↗</a>
 </div></div>
 
 <nav class="nav" aria-label="Main">
@@ -717,6 +718,43 @@ figure.app-stage{margin:0}
         <figcaption>Namuna screen, sample data</figcaption>
       </figure>
     </div>
+
+    <div class="case" id="ai-assistant">
+      <div class="case-text">
+        <p class="eyebrow">AI Assistant · Claude AI par bana</p>
+        <h3>Aap bolo, AI kaam karega<span class="new-tag">NEW</span></h3>
+        <p>Aapke computer aur business system se juda AI assistant. Hindi, Hinglish ya English mein likho ya bolo, aur woh kaam karke bata deta hai. Aapke business ke kaam use pehle se sikhaye jaate hain.</p>
+        <ul class="case-pts">
+          <li>“Order punch karo”: client, item aur qty seedha system mein</li>
+          <li>“PO banao”: requirement se purchase order ki entry aur PDF</li>
+          <li>“Dispatch karo”, “maal receive karo”: stock aur balance update</li>
+          <li>“Printer theek karo”: offline, atka hua print ya driver ki jaanch</li>
+          <li>“File dhundho”: computer ya Google Drive se purani file nikale</li>
+          <li>“Download karo”: report, bill ya Excel sahi folder mein rakhe</li>
+        </ul>
+        <div class="live-erp">
+          <a class="btn btn-primary" href="https://wa.me/919355210589?text=Hi%20Aakash%2C%20mujhe%20AI%20Assistant%20ka%20demo%20chahiye." target="_blank" rel="noopener">WhatsApp par AI demo maango →</a>
+          <small>Demo mein aapke hi kaam karke dikhayenge.</small>
+        </div>
+        <p class="case-next">Message bhejne ya file delete karne jaise kaam se pehle aapse poochta hai. Claude ka subscription alag se lagta hai, jo aap seedha Anthropic ko dete ho.</p>
+      </div>
+      <figure class="app-stage">
+        <div class="phone" role="img" aria-label="AI Assistant ki chat ka namuna: order punch, PO aur printer ke kaam bolkar karwana">
+          <div class="phone-in" aria-hidden="true">
+            <div class="ph-bar"><span>AI Assistant</span><small>READY</small></div>
+            <div class="ph-body">
+              <div class="ph-me">Sharma Traders ka order punch karo, 12x15 blue, 20 pcs</div>
+              <div class="ph-card"><div><b>Order punch ho gaya</b><small>Sharma Traders · 20 pcs</small></div><em>✓ Done</em></div>
+              <div class="ph-me">Printer nahi chal raha</div>
+              <div class="ph-card"><div><b>Atka hua print hataya</b><small>Test page nikal gaya</small></div><em>✓ Done</em></div>
+              <div class="ph-me">Pichhle mahine ka bill dhundho</div>
+              <div class="ph-card"><div><b>3 file mili</b><small>Downloads folder</small></div><em>Kholo</em></div>
+            </div>
+          </div>
+        </div>
+        <figcaption>Namuna screen, sample data</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -871,6 +909,7 @@ figure.app-stage{margin:0}
           <label><input type="checkbox" id="n4" value="MIS Dashboard">MIS Dashboard</label>
           <label><input type="checkbox" id="n5" value="Full ERP">Full ERP</label>
           <label><input type="checkbox" id="n7" value="Server ERP (web software)">Server ERP (web software)</label>
+          <label><input type="checkbox" id="n8" value="AI Assistant">AI Assistant</label>
           <label><input type="checkbox" id="n6" value="Website">Website</label>
         </div>
       </fieldset>
